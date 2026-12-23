@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Tana degli Ernici - Vico nel Lazio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- BARRA SUPERIORE -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🏛️</span>
+                <div>
+                    <strong>La Tana</strong><br>
+                    <small>degli Ernici</small>
+                </div>
+            </a>
+            <div class="nav-links">
+                <a href="#camere">Camere</a>
+                <a href="#borgo">Il Borgo</a>
+                <a href="#cantina">Esperienze</a>
+                <a href="#offerte">Offerte</a>
+                <a href="#disponibilita">Calendario</a>
+                <a href="#contatti">Contatti</a>
+            </div>
+            <a href="#disponibilita" class="btn btn-terracotta">Prenota Ora</a>
+        </div>
+    </nav>
+
+    <!-- COPERTINA HERO COME DA SPUNTO -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>La Tana<br>degli Ernici</h1>
+                <p>Ospitalità e fascino medievale nel cuore di Vico nel Lazio. Dimora storica su più livelli con pareti in pietra viva e comfort moderni.</p>
+                <a href="#borgo" class="btn btn-crema">Scopri il Borgo</a>
+            </div>
+            <div class="hero-card-foto">
+                <img src="https://unsplash.com" alt="Camera in pietra La Tana degli Ernici">
+            </div>
+        </div>
+    </header>
+
+    <!-- BARRA DISPONIBILITÀ FLOTTANTE -->
+    <div class="booking-bar-wrapper">
+        <form class="booking-bar" onsubmit="inviaRichiestaDisponibilita(event)">
+            <div class="input-group">
+                <label for="checkin">Check-in</label>
+                <input type="date" id="checkin" required>
+            </div>
+            <div class="input-group">
+                <label for="checkout">Check-out</label>
+                <input type="date" id="checkout" required>
+            </div>
+            <div class="input-group">
+                <label for="ospiti">Ospiti</label>
+                <select id="ospiti">
+                    <option value="1 Ospite">1 Ospite</option>
+                    <option value="2 Ospiti" selected>2 Ospiti</option>
+                    <option value="3 Ospiti">3 Ospiti</option>
+                    <option value="4 Ospiti (Intera casa)">4 Ospiti (Intera casa)</option>
+                </select>
+            </div>
+            <button type="submit" class="btn btn-terracotta btn-check">Verifica Disponibilità</button>
+        </form>
+    </div>
+
+    <!-- LE NOSTRE CAMERE -->
+    <section id="camere">
+        <div class="section-header">
+            <h2>Le Nostre Camere</h2>
+            <p>Due ambienti indipendenti ai piani superiori con bagno privato e dettagli in pietra viva.</p>
+        </div>
+        <div class="grid-2" id="contenitore-camere"></div>
+    </section>
+
+    <!-- NEL CUORE DEL BORGO ANTICO (Layout asimmetrico come da foto) -->
+    <section id="borgo" class="borgo-section">
+        <div class="borgo-grid">
+            <div class="borgo-text">
+                <h2>Nel Cuore del Borgo Antico</h2>
+                <p class="indirizzo-tag">Via della Riforma 10, Vico nel Lazio (FR)</p>
+                <p>Situata all'interno delle antiche mura turrite, <em>La Tana degli Ernici</em> si sviluppa su più livelli: un ingresso con cucina attrezzata in comune al piano d'accesso, e scale indipendenti che conducono alle due camere con bagno privato ai piani superiori.</p>
+                <p>Tappa ideale lungo il <strong>Cammino di San Benedetto</strong> e punto di partenza perfetto per esplorare i Monti Ernici.</p>
+            </div>
+            <div class="borgo-collage">
+                <img src="https://unsplash.com" alt="Vicoli di Vico nel Lazio" class="collage-tall">
+                <div class="collage-col">
+                    <img src="https://unsplash.com" alt="Scale in pietra">
+                    <img src="https://unsplash.com" alt="Mura medievali">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ESPERIENZA IN CANTINA -->
+    <section id="cantina">
+        <div class="cantina-card">
+            <div class="cantina-info">
+                <span class="badge">Su Prenotazione</span>
+                <h2>Aperitivi nella Cantina Storica</h2>
+                <p>Al livello inferiore della dimora, con ingresso indipendente dall'esterno, ti aspetta una cantina in pietra finemente ristrutturata. Un luogo intimo e suggestivo riservabile per <strong>aperitivi con prodotti tipici locali</strong> e degustazioni.</p>
+                <a href="https://wa.me." class="btn btn-terracotta" target="_blank">Prenota Esperienza in Cantina</a>
+            </div>
+            <img src="https://unsplash.com" alt="Cantina in pietra">
+        </div>
+    </section>
+
+    <!-- OFFERTE E PACCHETTI -->
+    <section id="offerte">
+        <div class="section-header">
+            <h2>Offerte e Pacchetti</h2>
+            <p>Promozioni stagionali e tariffe dedicate ai camminatori.</p>
+        </div>
+        <div class="grid-2" id="contenitore-offerte"></div>
+    </section>
+
+    <!-- CALENDARIO GOOGLE & CONTATTI -->
+    <section id="disponibilita">
+        <div class="section-header">
+            <h2>Calendario Disponibilità</h2>
+            <p>Controlla le date libere o scrivici direttamente per confermare il tuo soggiorno.</p>
+        </div>
+        <div class="calendar-wrapper">
+            <p style="text-align:center; padding: 20px; color: #666;">
+                <em>Qui inseriremo il codice iframe del tuo Google Calendar pubblico (ti guido io in 2 minuti a generarlo dal tuo account Google).</em>
+            </p>
+        </div>
+    </section>
+
+    <footer id="contatti">
+        <div class="footer-content">
+            <h3>La Tana degli Ernici</h3>
+            <p>Via della Riforma, 10 — 03010 Vico nel Lazio (FR)</p>
+            <p>Tel / WhatsApp: <a href="tel:+393332243179">333 224 3179</a> • Email: <a href="mailto:antonucci.paolo@yahoo.it">antonucci.paolo@yahoo.it</a></p>
+            <p class="cin">CIN: [Inserisci qui il codice CIN]</p>
+        </div>
+    </footer>
+
+    <!-- Tasto WhatsApp Flottante -->
+    <a href="https://wa.me" class="wa-float" target="_blank">
+        💬 <span>WhatsApp</span>
+    </a>
+
+    <!-- Modale Camera -->
+    <div class="modal" id="modal-camera">
+        <div class="modal-box">
+            <span class="chiudi-modal" onclick="chiudiCamera()">&times;</span>
+            <span class="badge" id="m-livello"></span>
+            <h3 id="m-titolo"></h3>
+            <img id="m-foto-grande" class="modal-foto-principale" src="" alt="Foto camera">
+            <div class="miniature" id="m-miniature"></div>
+            <p id="m-descrizione"></p>
+            <p id="m-dotazioni" class="dotazioni-text"></p>
+            <a id="m-wa-link" href="#" class="btn btn-wa" style="width:100%; text-align:center;" target="_blank">Richiedi questa camera su WhatsApp</a>
+        </div>
+    </div>
+
+    <script src="dati.js"></script>
+</body>
+</html>
