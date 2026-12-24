@@ -66,7 +66,7 @@ function inviaRichiestaDisponibilita(event) {
     const co = inputCheckout.value.split('-').reverse().join('/');
     const ospiti = document.getElementById('ospiti').value;
     const testo = encodeURIComponent(`Ciao! Vorrei verificare la disponibilità a La Tana degli Ernici dal ${ci} al ${co} per ${ospiti}.`);
-    window.open(`https://wa.me{NUMERO_WHATSAPP}?text=${testo}`, '_blank');
+    window.open(`https://wa.me/${NUMERO_WHATSAPP}?text=${testo}`, '_blank');
 }
 
 // Stampa le 2 camere
@@ -101,7 +101,7 @@ function apriCamera(i) {
     });
 
     const msg = encodeURIComponent(`Ciao! Vorrei informazioni sulla disponibilità per "${cam.nome}" a La Tana degli Ernici.`);
-    document.getElementById('m-wa-link').href = `https://wa.me{NUMERO_WHATSAPP}?text=${msg}`;
+    document.getElementById('m-wa-link').href = `https://wa.me/${NUMERO_WHATSAPP}?text=${msg}`;
     document.getElementById('modal-camera').classList.add('attivo');
 }
 
@@ -130,7 +130,7 @@ datiOfferte.forEach(o => {
                 </div>
                 <div>
                     <div class="prezzo">${o.prezzo}</div>
-                    <a href="https://wa.me{NUMERO_WHATSAPP}?text=${msg}" class="btn btn-wa" style="width:100%; text-align:center;" target="_blank">Richiedi su WhatsApp</a>
+                    <a href="https://wa.me/${NUMERO_WHATSAPP}?text=${msg}" class="btn btn-wa" style="width:100%; text-align:center;" target="_blank">Richiedi su WhatsApp</a>
                 </div>
             </div>
         `;
