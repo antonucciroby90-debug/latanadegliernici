@@ -11,10 +11,14 @@ const datiCamere = [
         livello: "Primo Piano • Bagno Privato",
         breve: "Camera matrimoniale intima al primo piano con dettagli in pietra viva e bagno riservato.",
         descrizione: "Raggiungibile tramite la scala interna indipendente dall'ingresso comune, questa camera unisce il fascino della pietra viva e dei toni caldi terracotta a un bagno privato completo di ogni comfort.",
-        dotazioni: "✦ Letto matrimoniale • ✦ Bagno privato • ✦ Riscaldamento autonomo • ✦ Wi-Fi",
+        dotazioni: "✦ Letto matrimoniale • ✦ Bagno privato • ✦ Riscaldamento autonomo • ✦ Wi-Fi • ✦ TV",
         foto: [
-            "camera1.JPG",
-            "https://unsplash.com"
+            "1_A.jpg",
+            "1_B.jpg",
+            "1_C.jpg",
+            "1_D.jpg",
+            "1_E.jpg",
+            "1_F.jpg"
         ]
     },
     {
@@ -22,7 +26,7 @@ const datiCamere = [
         livello: "Secondo Piano • Bagno in Camera",
         breve: "Camera luminosa e riservata all'ultimo livello della dimora con bagno in camera.",
         descrizione: "Situata al secondo piano della casa, regala silenzio assoluto e tutta l'atmosfera delle dimore storiche di Vico nel Lazio. Dotata di bagno in camera e vista sui tetti del centro storico.",
-        dotazioni: "✦ Letto matrimoniale • ✦ Bagno in camera • ✦ Wi-Fi gratuito • ✦ Set cortesia",
+        dotazioni: "✦ Letto matrimoniale • ✦ Bagno in camera • ✦ Wi-Fi gratuito • ✦ Set cortesia • ✦ TV",
         foto: [
             "camera2.JPG",
             "https://unsplash.com"
