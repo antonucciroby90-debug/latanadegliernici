@@ -91,7 +91,26 @@ section { padding: 60px 20px; max-width: 1150px; margin: 0 auto; }
 .prezzo { font-size: 1.5rem; font-weight: bold; color: var(--terracotta); margin: 16px 0; font-family: Georgia, serif; }
 
 /* Calendario & Footer */
-.calendar-wrapper { background: var(--crema-card); border-radius: 10px; border: 1px solid var(--sabbia); overflow: hidden; padding: 10px; }
+.calendar-wrapper { 
+    background: var(--crema-card); 
+    border-radius: 10px; 
+    border: 1px solid var(--sabbia); 
+    overflow-x: auto; 
+    -webkit-overflow-scrolling: touch;
+    padding: 10px; 
+}
+.calendar-wrapper iframe {
+    width: 100%;
+    min-width: 600px;
+    height: 450px;
+    border: 0;
+}
+@media (min-width: 768px) {
+    .calendar-wrapper iframe {
+        min-width: 100%;
+        height: 550px;
+    }
+}
 footer { background: #261d19; color: #efe9df; text-align: center; padding: 50px 20px; margin-top: 40px; }
 footer h3 { font-size: 1.8rem; margin-bottom: 10px; color: var(--oro); }
 footer a { color: #fff; text-decoration: none; }
