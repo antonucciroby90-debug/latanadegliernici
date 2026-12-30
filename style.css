@@ -17,9 +17,8 @@ h1, h2, h3, .logo strong { font-family: 'Georgia', serif; }
 /* Navbar */
 .navbar { background: var(--crema-card); border-bottom: 1px solid var(--sabbia); position: sticky; top: 0; z-index: 100; padding: 12px 20px; }
 .nav-container { max-width: 1150px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 15px; }
-css
 .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; }
-.logo-img { height: 44px; width: auto; flex-shrink: 0; }
+.logo-img { height: 54px; width: auto; flex-shrink: 0; }
 .logo-testo { font-family: 'Georgia', serif; font-size: 1.3rem; font-weight: bold; color: var(--terracotta); line-height: 1.15; }
 @media (max-width: 480px) {
     .navbar { padding: 10px 12px; }
