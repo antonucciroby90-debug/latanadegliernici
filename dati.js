@@ -28,8 +28,11 @@ const datiCamere = [
         descrizione: "Situata al secondo piano della casa, regala silenzio assoluto e tutta l'atmosfera delle dimore storiche di Vico nel Lazio. Dotata di bagno in camera e vista sui tetti del centro storico.",
         dotazioni: "✦ Letto matrimoniale • ✦ Bagno in camera • ✦ Wi-Fi gratuito • ✦ Set cortesia • ✦ TV",
         foto: [
-            "camera2.JPG",
-            "https://unsplash.com"
+            "2_A.JPG",
+            "2_B.JPG",
+            "2_C.JPG",
+            "2_D.JPG",
+            "2_E.JPG"
         ]
     }
 ];
